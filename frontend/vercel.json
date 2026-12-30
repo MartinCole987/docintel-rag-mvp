@@ -1,0 +1,6 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": null,
+  "buildCommand": "node -e \"require('fs').writeFileSync('config.js','window.APP_CONFIG = '+JSON.stringify({API_BASE:process.env.API_BASE||''})+';')\"",
+  "outputDirectory": "."
+}

@@ -1,0 +1,78 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [4 0 R 6 0 R 8 0 R] /Count 3 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 5 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+5 0 obj
+<< /Length 348 >>
+stream
+BT
+/F1 12 Tf
+14 TL
+50 750 Td
+(Atlas-7 Product Datasheet) Tj T*
+(The Atlas-7 is Acme Robotics' autonomous warehouse robot. It has a maximum payload of) Tj T*
+(250 kilograms and a battery life of 14 hours on a single charge. The robot navigates) Tj T*
+(using LiDAR and stereo cameras and can travel at speeds of up to 2.5 meters per second.) Tj T*
+ET
+endstream
+endobj
+6 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 7 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+7 0 obj
+<< /Length 328 >>
+stream
+BT
+/F1 12 Tf
+14 TL
+50 750 Td
+(Warranty and Support) Tj T*
+(Every Atlas-7 ships with a standard warranty of 24 months covering parts and labor.) Tj T*
+(Extended warranty plans can add up to 36 additional months. Support tickets are answered) Tj T*
+(within four business hours by the Acme Robotics customer success team.) Tj T*
+ET
+endstream
+endobj
+8 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 9 0 R /Resources << /Font << /F1 3 0 R >> >> >>
+endobj
+9 0 obj
+<< /Length 293 >>
+stream
+BT
+/F1 12 Tf
+14 TL
+50 750 Td
+(Safety Guidelines) Tj T*
+(Operators must complete the certified safety course before deploying an Atlas-7.) Tj T*
+(The emergency stop button must be tested every week. Keep a clearance of at least one) Tj T*
+(meter around the robot while it is charging.) Tj T*
+ET
+endstream
+endobj
+xref
+0 10
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000000323 00000 n 
+0000000722 00000 n 
+0000000848 00000 n 
+0000001227 00000 n 
+0000001353 00000 n 
+trailer
+<< /Size 10 /Root 1 0 R >>
+startxref
+1697
+%%EOF

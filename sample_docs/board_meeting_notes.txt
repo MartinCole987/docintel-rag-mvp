@@ -1,0 +1,9 @@
+# Q3 Board Meeting Notes
+
+Revenue for the third quarter reached 4.2 million dollars, an increase of 18 percent year over year.
+The board approved a hiring plan for twelve new engineers in the robotics division.
+
+# Risks
+
+The primary supply chain risk is a shortage of LiDAR sensors from our single supplier.
+Management will qualify a second supplier by the end of the fourth quarter.

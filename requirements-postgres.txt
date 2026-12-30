@@ -1,0 +1,4 @@
+# Extra packages for PostgreSQL + pgvector (Supabase / Render / Neon / RDS)
+-r requirements.txt
+psycopg[binary]>=3.2
+pgvector>=0.3
